@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050505">
+<title>Welcome to RAMAL GANG</title>
+<style>
+:root{--gold:#f4c44e;--gold2:#fff0ad;--black:#050505}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#050505;color:#f8f5e9;font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:-30%;z-index:-2;background:radial-gradient(ellipse at 20% 20%,#72500b55,transparent 38%),radial-gradient(ellipse at 80% 70%,#b8861c33,transparent 35%),#050505;animation:drift 12s ease-in-out infinite alternate}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.13;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.28'/%3E%3C/svg%3E")}
+@keyframes drift{to{transform:translate(4%,3%) scale(1.08)}}
+@keyframes shine{0%{background-position:0% 50%}100%{background-position:200% 50%}}
+@keyframes float{50%{transform:translateY(-9px)}}
+@keyframes pulse{50%{box-shadow:0 0 35px #e6b83d55, inset 0 0 20px #e6b83d18}}
+header{padding:20px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #c99d3b44}
+.brand{font-weight:900;letter-spacing:2px;color:var(--gold);font-size:17px}
+nav a{color:#eee;text-decoration:none;margin-left:18px;font-size:13px}
+nav a:hover{color:var(--gold)}
+.hero{min-height:80vh;display:grid;place-items:center;text-align:center;padding:70px 20px 55px;position:relative}
+.hero-inner{max-width:850px}
+.crown{font-size:50px;display:block;animation:float 3s ease-in-out infinite}
+.eyebrow{color:var(--gold);letter-spacing:5px;font-size:12px;font-weight:bold}
+h1{font-size:clamp(43px,10vw,92px);line-height:.98;margin:18px 0;background:linear-gradient(100deg,#fff4c5,#d39b25,#fff2b4,#9d6b12,#fff4c5);background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite;font-weight:1000;letter-spacing:-3px}
+.tagline{font-size:clamp(17px,3vw,23px);letter-spacing:3px;color:#f6df9c;font-weight:800}
+.intro{max-width:680px;margin:25px auto;color:#c9c4b7;line-height:1.8;font-size:16px}
+.cta{display:inline-block;margin-top:18px;padding:14px 27px;border-radius:30px;text-decoration:none;color:#130e03;background:linear-gradient(110deg,#b77b12,#ffe69a,#c38b1d);font-weight:900;letter-spacing:1px;box-shadow:0 8px 30px #c58b2733}
+section{padding:65px 7%}
+.section-title{text-align:center;margin-bottom:35px}
+.section-title small{color:var(--gold);letter-spacing:4px;font-weight:bold}
+h2{font-size:clamp(27px,5vw,43px);margin:10px 0;color:#fff0bd}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:1050px;margin:auto}
+.card{border:1px solid #c99d3b66;border-radius:22px;overflow:hidden;background:linear-gradient(145deg,#17140d,#080808 65%);box-shadow:0 10px 35px #0008;transition:.25s;animation:pulse 5s infinite}
+.card:hover{transform:translateY(-6px);border-color:#f4c44e}
+.art{height:190px;display:grid;place-items:center;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 60%,#9a6a1e55,transparent 58%),linear-gradient(135deg,#18130a,#050505)}
+.art:before,.art:after{content:"";position:absolute;width:240px;height:240px;border:1px solid #e8bd5b66;border-radius:42%;animation:spin 14s linear infinite}
+.art:after{width:180px;height:180px;animation-direction:reverse;animation-duration:10s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.art span{font-size:76px;filter:drop-shadow(0 0 17px #e9b63c88);z-index:1;animation:float 3s ease-in-out infinite}
+.card-body{padding:22px}
+.card h3{margin:0 0 10px;color:var(--gold2);font-size:23px}
+.card p{margin:0;color:#c9c4b7;line-height:1.65;font-size:14px}
+.examples{margin-top:14px;color:#e5c77d;font-size:13px;line-height:1.8}
+.message{max-width:900px;margin:auto;border:1px solid #c99d3b77;border-radius:24px;padding:32px;background:linear-gradient(135deg,#17130a,#080808);text-align:center}
+.message p{color:#e3ddcf;line-height:1.9;font-size:16px}
+.quote{font-size:clamp(22px,4vw,34px);font-weight:900;color:var(--gold2);margin:10px}
+footer{text-align:center;padding:35px 15px;border-top:1px solid #c99d3b44;color:#aaa;font-size:13px;line-height:1.8}
+footer strong{color:var(--gold);letter-spacing:2px}
+@media(max-width:650px){header{padding:17px 5%}nav a{margin-left:9px;font-size:11px}.grid{grid-template-columns:1fr}.art{height:165px}section{padding:52px 5%}.hero{min-height:72vh}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">👑 RAMAL GANG</div>
+  <nav><a href="#welcome">WELCOME</a><a href="#vibes">OUR VIBE</a><a href="#message">MESSAGE</a></nav>
+</header>
+
+<main>
+<section class="hero" id="welcome">
+  <div class="hero-inner">
+    <span class="crown">👑</span>
+    <div class="eyebrow">YOU'RE OFFICIALLY INVITED</div>
+    <h1>RAMAL GANG</h1>
+    <div class="tagline">WE MOVE DIFFERENT. ⚡</div>
+    <p class="intro">Welcome to the crew! This is a place for gaming, entertainment, lifestyle and positive vibes. Bring your energy, share your talent, support one another and make every moment count. Respect is the rule, good vibes are the culture.</p>
+    <a class="cta" href="#vibes">ENTER THE GANG ↓</a>
+  </div>
+</section>
+
+<section id="vibes">
+  <div class="section-title"><small>FOUR SIDES. ONE CREW.</small><h2>WHAT WE'RE ABOUT</h2></div>
+  <div class="grid">
+    <article class="card">
+      <div class="art"><span>🎮</span></div>
+      <div class="card-body"><h3>GAMING</h3><p>Game on, level up and celebrate the wins. Whether it's console or mobile, bring your best game and enjoy the challenge.</p><div class="examples">Examples: Roblox • PS4 • challenges • gameplay highlights</div></div>
+    </article>
+    <article class="card">
+      <div class="art"><span>🎬</span></div>
+      <div class="card-body"><h3>ENTERTAINMENT</h3><p>Make people smile, share your creativity and keep the fun going. Every member has something worth sharing.</p><div class="examples">Examples: funny moments • skits • trends • reactions</div></div>
+    </article>
+    <article class="card">
+      <div class="art"><span>🌆</span></div>
+      <div class="card-body"><h3>LIFESTYLE</h3><p>Show your interests, goals, hobbies and everyday highlights. Be yourself and let your journey inspire others.</p><div class="examples">Examples: daily moments • hobbies • fashion • goals</div></div>
+    </article>
+    <article class="card">
+      <div class="art"><span>✨</span></div>
+      <div class="card-body"><h3>GOOD VIBES</h3><p>Respect everyone, encourage your people and celebrate each other's progress. No bullying, no hate — just positive energy.</p><div class="examples">Examples: friendship • motivation • support • laughter</div></div>
+    </article>
+  </div>
+</section>
+
+<section id="message">
+  <div class="section-title"><small>A MESSAGE FROM BARAK</small><h2>TO THE RAMAL GANG</h2></div>
+  <div class="message">
+    <div class="quote">“ONE CREW. BIG ENERGY. GOOD MEMORIES.”</div>
+    <p>To everyone joining RAMAL GANG: welcome! This is more than a name — it's a community built on friendship, creativity, respect and having fun. Let's share our gaming moments, make entertaining content, enjoy our lifestyles and keep encouraging one another.</p>
+    <p>Stay real, stay respectful, support your fellow members and never be afraid to show your talents. Every member matters. Let's make great memories together and keep the energy positive.</p>
+    <div class="tagline">WELCOME TO RAMAL GANG! 👑⚡</div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <strong>BY BARAK_ RAMALGANG</strong><br>
+  RAMAL GANG • WE MOVE DIFFERENT<br>
+  <span>Gaming · Entertainment · Lifestyle · Good Vibes</span>
+</footer>
+</body>
+</html>
